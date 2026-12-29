@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { LocationPage } from "@/components/LocationPage"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pool-builders-sydney" },
   title: { absolute: "Pool Builders in Sydney: Costs, Rules & Quotes | PoolHub" },
   description:
     "What to know before you hire a pool builder in Sydney: costs, site access and approvals, plus a free way to ask local builders to quote.",

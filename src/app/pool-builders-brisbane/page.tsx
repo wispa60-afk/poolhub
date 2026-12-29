@@ -3,6 +3,7 @@ import { LocationPage } from "@/components/LocationPage"
 import { QldPoolGuide } from "@/components/QldPoolGuide"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pool-builders-brisbane" },
   title: { absolute: "Pool Builders in Brisbane: 2026 Costs, Rules & Quotes | PoolHub" },
   description:
     "What a pool costs in Brisbane in 2026, Queensland approvals, deposit limits and what to check before you sign with a pool builder.",
