@@ -3,6 +3,7 @@ import { LocationPage } from "@/components/LocationPage"
 import { QldPoolGuide } from "@/components/QldPoolGuide"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pool-builders-gold-coast" },
   title: { absolute: "Pool Builders on the Gold Coast: 2026 Costs, Rules & Quotes | PoolHub" },
   description:
     "What a pool costs on the Gold Coast in 2026, water table and canal block issues, Queensland approvals and what to check before you sign.",
